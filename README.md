@@ -60,25 +60,26 @@ A atividade propõe configurar salário, taxa de rendimento da carteira e uma su
 
 Os percentuais devem ser conferidos na tabela de apoio da pasta de trabalho. Cada perfil precisa totalizar **100%** entre os seis tipos de FII. Os percentuais são parâmetros ilustrativos do exercício, não uma recomendação financeira.
 
-> |PERFIL	|TIPO DE FII	|%
-  |Conservador	|PAPEL	|30%
-  |Conservador	|TIJOLO	|50%
-  |Conservador	|HÍBRIDOS	|10%
-  |Conservador	|FOFs	|10%
-  |Conservador	|DESENVOLVIMENTO	|0%
-  |Conservador	|HOTELARIAS	|0%
+> |PERFIL	|TIPO DE FII	|%|
+> | :--- | :--- | :---: |
+  |Conservador	|PAPEL	|30%|
+  |Conservador	|TIJOLO	|50%|
+  |Conservador	|HÍBRIDOS	|10%|
+  |Conservador	|FOFs	|10%|
+  |Conservador	|DESENVOLVIMENTO	|0%|
+  |Conservador	|HOTELARIAS	|0%|
   |---|---|
-  |Moderado	|PAPEL	|32%
-  |Moderado	|TIJOLO	|40%
-  |Moderado	|HÍBRIDOS	|8%
-  |Moderado	|FOFs	|10%
-  |Moderado	DESENVOLVIMENTO	|5%
-  |Moderado	HOTELARIAS	|5%
+  |Moderado	|PAPEL	|32%|
+  |Moderado	|TIJOLO	|40%|
+  |Moderado	|HÍBRIDOS	|8%|
+  |Moderado	|FOFs	|10%|
+  |Moderado	DESENVOLVIMENTO	|5%|
+  |Moderado	HOTELARIAS	|5%|
   |---|---|
-  |Agressivo	|PAPEL	|50%
-  |Agressivo	|TIJOLO	|10%
-  |Agressivo	|HÍBRIDOS	|5%
-  |Agressivo	|FOFs	|5%
-  |Agressivo	|DESENVOLVIMENTO	|20%
-  |Agressivo	|HOTELARIAS	|10%
+  |Agressivo	|PAPEL	|50%|
+  |Agressivo	|TIJOLO	|10%|
+  |Agressivo	|HÍBRIDOS	|5%|
+  |Agressivo	|FOFs	|5%|
+  |Agressivo	|DESENVOLVIMENTO	|20%|
+  |Agressivo	|HOTELARIAS	|10%|
 
