@@ -83,12 +83,35 @@ Os percentuais devem ser conferidos na tabela de apoio da pasta de trabalho (Pla
 
 ## Simulação de Investimento
 
-Conforme a imagem I, podemos conferir que, após fornecer os parâmetros do salário, a planilha sugeriu um aporte de 30%. Entretanto, esse campo é apenas uma sugestão e não vincula os demais campos, pois cada pessoa deve avaliar quanto está disposta a aportar mensalmente de acordo com sua renda. Já o campo "Quanto investir por mês" vincula todos os cálculos da planilha, assim como os campos "Por quantos anos" e "Taxa de rendimento mensal". Na imagem II, temos o comparativo com a imagem I, confirmando que, ao informarmos parâmetros diferentes, obtemos resultados diferentes.
+Conforme a Simulação I, podemos conferir que, após fornecer os parâmetros do salário, a planilha sugeriu um aporte de 30%. Entretanto, esse campo é apenas uma sugestão e não vincula os demais campos, pois cada pessoa deve avaliar quanto está disposta a aportar mensalmente de acordo com sua renda. Já o campo "Quanto investir por mês" vincula todos os cálculos da planilha, assim como os campos "Por quantos anos" e "Taxa de rendimento mensal". 
 
-## IMAGEM I
+Na Simulação II, informamos outros parâmetros, e comparando com a Simulação I, confirmamos que obtivemos resultados diferentes.
 
-![Simulação I](Simulação%20I.png)
+## SIMULAÇÃO I
 
-## IMAGEM II
+![Simulação I](Simulação%20I.png)                                                                           
 
-![Simulação II](Simulação%20II.png)
+##  SIMULAÇÃO II
+
+ ![Simulação II](Simulação%20II.png)
+
+
+## Projeção Patrimonial do Investimento
+
+## Evolução Patrimonial Simulação I
+
+![Evolução Patrimonial Simulação I](Evolução%20Patrimonial%20Simulação%20I.png) 
+
+## Evolução Patrimonial Simulação II
+
+![Evolução Patrimonial Simulação II](Evolução%20Patrimonial%20Simulação%20II.png) 
+
+## Aporte por Tipo de Perfil do Investidor e Tipo de FII
+
+## Aporte por Tipo de Perfil Simulação I
+
+![Aporte por Tipo de Perfil do Investidor Simulação I](Aporte%20por%20Tipo%20de%20Perfil%20do%20Investidor%20Simulação%20I.png) 
+
+## Aporte por Tipo de Perfil Simulação II
+
+![Aporte por Tipo de Perfil do Investidor Simulação II](Aporte%20por%20Tipo%20de%20Perfil%20do%20Investidor%20Simulação%20II.png) 
