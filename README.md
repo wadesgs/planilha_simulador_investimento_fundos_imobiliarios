@@ -83,4 +83,12 @@ Os percentuais devem ser conferidos na tabela de apoio da pasta de trabalho (Pla
 
 ## Simulação de Investimento
 
-Conforme a imagem ![Simulação I](Simulação%20I.png), podemos conferir que, após fornecer os parâmetros do salário, a planilha sugeriu um aporte de 30%. Entretanto, esse campo é apenas uma sugestão e não vincula os demais campos, pois cada pessoa deve avaliar quanto está disposta a aportar mensalmente de acordo com sua renda. Já o campo "Quanto investir por mês" vincula todos os cálculos da planilha, assim como os campos "Por quantos anos" e "Taxa de rendimento mensal". Na imagem ![Simulação II](Simulação%20II.png), temos o comparativo com a imagem I, confirmando que, ao informarmos parâmetros diferentes, obtemos resultados diferentes.
+Conforme a imagem I, podemos conferir que, após fornecer os parâmetros do salário, a planilha sugeriu um aporte de 30%. Entretanto, esse campo é apenas uma sugestão e não vincula os demais campos, pois cada pessoa deve avaliar quanto está disposta a aportar mensalmente de acordo com sua renda. Já o campo "Quanto investir por mês" vincula todos os cálculos da planilha, assim como os campos "Por quantos anos" e "Taxa de rendimento mensal". Na imagem II, temos o comparativo com a imagem I, confirmando que, ao informarmos parâmetros diferentes, obtemos resultados diferentes.
+
+## IMAGEM I
+
+![Simulação I](Simulação%20I.png)
+
+## IMAGEM II
+
+![Simulação II](Simulação%20II.png)
