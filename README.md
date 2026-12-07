@@ -81,3 +81,6 @@ Os percentuais devem ser conferidos na tabela de apoio da pasta de trabalho (Pla
 |Agressivo	|DESENVOLVIMENTO	|20%|
 |Agressivo	|HOTELARIAS	|10%|
 
+## Simulação de Investimento
+
+Conforme imagem [Simulação I](Simulação I.png), podemos conferir que após forencer os parâmetos do salário, a planilha sugestinou um aporte de 30%, entretanto, esse campo é somente sugerido, não vincula os demais campos, pois cada pessoa deve fazer uma avaliação de quanto está disposta a aportar mensalmente de acordo com sua renda, no campo "Quanto investir por mês", este sim vicula todos os calculos da planilha, bem como o campo "Por quanto anos" e Taxa de rendimento mensal". Na imagem [Simulação II](Simulação II.png), temos o compartivo com a imagem I e a certeza que ao informarmos parametros diferentes teremos resultados diferentes.
